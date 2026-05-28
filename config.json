@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "productprocess",
+        "uuid": 24499035,
+        "checksum": "epeann"
+    },
+    "settings": {
+        "retries": 2,
+        "enabled": false,
+        "mode": "staging"
+    }
+}
